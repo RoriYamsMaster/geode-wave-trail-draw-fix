@@ -1,3 +1,6 @@
+# v1.3.0 (2026-12-28)
+- Unofficial port to Geometry Dash 2.2091 and Geode 6
+
 # v1.2.0
 - update to 2.2081
 
